@@ -1,0 +1,16 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "遇事不决"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "遇事不决",
+		"navigationBarBackgroundColor": "#faf6ec",
+		"backgroundColor": "#d9d2c2"
+	}
+}
