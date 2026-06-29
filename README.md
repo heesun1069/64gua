@@ -1,5 +1,7 @@
 # 遇事不决 · 64卦卜卦
 
+> 在线试用：https://heesun1069.github.io/64gua/ （手机/电脑浏览器直接打开即可，无需安装）
+
 Uni-app (Vue3 + TypeScript + Vite) 一套代码，可编译到 H5（电脑浏览器）/ iOS / 安卓 / 微信等小程序。
 
 ## 运行（电脑浏览器，H5）
